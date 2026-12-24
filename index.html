@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="id" class="locked">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>A Birthday Beneath the Ocean</title>
+<link rel="icon" href="assets/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader">A little ocean is waking up…</div>
+<canvas id="sea" aria-hidden="true"></canvas>
+<button id="sound" aria-pressed="false">Lagu: mati</button>
+<div id="depth" aria-hidden="true"><i></i><span>0 m</span></div>
+<main>
+<section id="entrance" class="rays">
+  <h1>Somewhere in this endless ocean…</h1>
+  <p class="late">Happy 19th birthday, Marey.</p>
+  <p class="late">There’s a little world made just for you.</p>
+  <button class="btn late" id="start">Start the Journey</button>
+  <small class="late">A Birthday Beneath the Ocean</small>
+</section>
+<section id="dive">
+  <h2>Every ocean has its own story…</h2>
+  <p>Dan hari ini, ada satu cerita kecil yang ingin Rio ceritakan untuk Marey.</p>
+</section>
+<section id="world">
+  <h2>Sebuah dunia untuk Marey</h2>
+  <p>Sentuh ubur-ubur, kerang, dan bintang laut.</p>
+  <div class="reef">
+    <button class="jelly" aria-label="Ubur-ubur" data-title="Dari ubur-ubur" data-msg="Even the deepest ocean isn’t as mysterious as how special you are."></button>
+    <button class="shell" aria-label="Kerang" data-title="Dari dalam kerang" data-msg="Di antara jutaan hal indah di dunia, hari ini adalah tentang kamu."></button>
+    <button class="star" aria-label="Bintang laut" data-title="Dari bintang laut" data-msg="Semoga harimu selembut cahaya yang sampai ke dasar laut."></button>
+  </div>
+</section>
+<section id="treasures">
+  <h2>Little treasures</h2>
+  <p>Setiap orang menyimpan keindahannya sendiri. Ini empat untukmu.</p>
+  <div class="chests">
+    <button data-title="Your Smile" data-msg="Semoga selalu ada alasan untuk tersenyum, bahkan di hari-hari yang terasa berat.">Your Smile</button>
+    <button data-title="Your Dreams" data-msg="Semoga semua hal indah yang sedang kamu perjuangkan perlahan menemukan jalannya.">Your Dreams</button>
+    <button data-title="Your Happiness" data-msg="Semoga kebahagiaan selalu menemukan jalan untuk kembali kepadamu.">Your Happiness</button>
+    <button data-title="Your Journey" data-msg="Semoga perjalanan hidupmu dipenuhi cerita indah yang belum pernah kamu bayangkan.">Your Journey</button>
+  </div>
+</section>
+<section id="day" class="rays">
+  <p>December 24th, 2007</p>
+  <p>On this day, someone wonderful came into this world.</p>
+  <div class="big">19</div>
+  <p>Sembilan belas tahun penuh cahaya.</p>
+  <h2>HAPPY BIRTHDAY, MAREY!</h2>
+  <p>Today, the ocean celebrates you.</p>
+</section>
+<section id="cake">
+  <h2>Tiup lilinmu, Marey</h2>
+  <p>Ucapkan harapan, lalu usap atau sentuh lilinnya.</p>
+  <div class="cake"><div class="candles"></div><div class="tier one"></div><div class="tier two"></div></div>
+  <p id="blown" aria-live="polite"></p>
+</section>
+<section id="nineteen">
+  <h2>19 mutiara untuk 19 tahunmu</h2>
+  <p>Nyalakan satu per satu.</p>
+  <div class="pearls"></div>
+  <p id="count" aria-live="polite">0 dari 19</p>
+</section>
+<section id="post">
+  <p>There’s something I want you to read…</p>
+  <div class="envelope" aria-hidden="true"><i></i></div>
+  <button class="btn" id="open">Open Your Letter</button>
+</section>
+<section id="wish">
+  <h2>Make a Wish, Marey.</h2>
+  <p>Pejamkan mata sejenak, pikirkan satu harapan, lalu sentuh mutiara ini.</p>
+  <button id="pearl" aria-label="Sentuh mutiara"></button>
+  <p id="wished" aria-live="polite"></p>
+</section>
+<section id="end" class="rays">
+  <p>Every journey has an ending…</p>
+  <p>But some beautiful memories stay forever.</p>
+  <h2>Happy Birthday, Marey.</h2>
+  <p>With love, from Rio.</p>
+  <button class="btn" id="replay">Replay Our Ocean Journey</button>
+</section>
+</main>
+<dialog id="note"><h3></h3><p></p><form method="dialog"><button class="btn">Tutup</button></form></dialog>
+<dialog id="letter">
+  <p>Dear Marey,</p>
+  <p>Happy Birthday!</p>
+  <p>Hari ini adalah hari spesial, hari ketika seseorang yang begitu istimewa lahir ke dunia.</p>
+  <p>Rio berharap di usia barumu ini, kamu selalu diberikan kebahagiaan, kesehatan, ketenangan, dan banyak alasan untuk tersenyum.</p>
+  <p>Semoga semua impian yang kamu simpan perlahan menjadi kenyataan. Semoga setiap langkah yang kamu ambil membawa kamu menuju hal-hal baik.</p>
+  <p>Jangan pernah lupa bahwa kamu layak mendapatkan banyak hal indah dalam hidup.</p>
+  <p>Terima kasih sudah menjadi dirimu sendiri.</p>
+  <p>Enjoy your special day, Marey.</p>
+  <p>With love,<br>Rio.</p>
+  <form method="dialog"><button class="btn">Lipat surat</button></form>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
